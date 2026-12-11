@@ -53,7 +53,7 @@ footer a { color: var(--copper); }
   <p><strong>Contact:</strong> <a href="mailto:ocoeestudiosllc@gmail.com">ocoeestudiosllc@gmail.com</a></p>
 
   <h2>Summary</h2>
-  <p>Root &amp; Shelter stores all user data locally on your device. We do not collect, transmit, or store your personal information on any server. No account is required to use the app.</p>
+  <p>Root &amp; Shelter stores all user data locally on your device. No account is required. When you enable the optional Updates feature, the app contacts the National Weather Service and USGS on your behalf; otherwise no data leaves your device.</p>
 
   <h2>Data Stored on Your Device</h2>
   <p>The following data is created and stored locally when you use the app:</p>
@@ -67,9 +67,10 @@ footer a { color: var(--copper); }
     <li>Garden plans, seed inventory, harvest and preservation records</li>
     <li>Pantry inventory</li>
     <li>Guide bookmarks and personal notes</li>
+    <li>Watch-area coordinates and saved briefings (Updates)</li>
     <li>App settings and preferences</li>
   </ul>
-  <p>This data never leaves your device unless you explicitly export or share it.</p>
+  <p>This data never leaves your device unless you explicitly export, share, or enable an online feature described below.</p>
 
   <h2>Location Data</h2>
   <p>Root &amp; Shelter may request access to your device's GPS to:</p>
@@ -78,13 +79,22 @@ footer a { color: var(--copper); }
     <li>Calculate distances to saved places and facilities</li>
     <li>Show your position on the offline map</li>
   </ul>
-  <p>Location data is processed entirely on your device. It is not transmitted to any server. You can deny location permission and enter coordinates manually instead.</p>
+  <p>Location data is processed on your device. It is not transmitted to any server unless you enable Updates (see below). You can deny location permission and enter coordinates manually instead.</p>
 
   <h2>Map Data</h2>
   <p>The offline map feature downloads map tiles from OpenFreeMap (openfreemap.org) for display. These tile requests are made directly from your device to the tile server. We do not operate the tile server and do not receive your map requests. Downloaded tiles are cached on your device for offline use. Map data is sourced from OpenStreetMap contributors under the Open Data Commons Open Database License (ODbL).</p>
 
   <h2>Facility Directory</h2>
   <p>The regional facility directory contains publicly available data from OpenStreetMap. This data is bundled with the app or downloaded to your device. It is not personalized and does not contain your information.</p>
+
+  <h2>Optional Online Updates</h2>
+  <p>The Updates feature is off by default. When you enable it, the app sends requests from your device to:</p>
+  <ul>
+    <li><strong>National Weather Service (NWS):</strong> Your watch-area coordinates are sent to api.weather.gov to retrieve weather alerts, forecasts, and observation data. NWS is a U.S. government service; requests are subject to their <a href="https://www.weather.gov/privacy">privacy policy</a>.</li>
+    <li><strong>U.S. Geological Survey (USGS):</strong> The app requests recent earthquake data from earthquake.usgs.gov. USGS earthquake feeds are public and filtered on-device around your watch area. Requests are subject to the <a href="https://www.usgs.gov/privacy-policy">USGS privacy policy</a>.</li>
+  </ul>
+  <p>These services receive network information such as your IP address. No household records, medical information, or personal data is included in these requests. Briefing results are saved locally for offline reading. No background requests are made; updates refresh only while the Updates screen is open and you have opted in.</p>
+  <p>You can disable Updates at any time. Disabling it stops all external requests and preserves your saved briefings for offline access.</p>
 
   <h2>Google Play Billing</h2>
   <p>If you purchase the full unlock ($0.99, one-time), the transaction is processed by Google Play. Google handles payment processing according to their own privacy policy. We receive a purchase confirmation (product ID, transaction ID, and purchase date) which is stored locally on your device to verify your unlock status. We do not receive or store your payment details, credit card number, or Google account information.</p>
@@ -93,7 +103,7 @@ footer a { color: var(--copper); }
   <p>Root &amp; Shelter does not include any analytics SDKs, crash reporters, advertising frameworks, or tracking tools. We do not collect usage data, device identifiers, or behavioral information.</p>
 
   <h2>No Cloud Storage or Sync</h2>
-  <p>There is no cloud backend, no user accounts, and no server-side storage. If you uninstall the app or clear its data, your locally stored records are permanently deleted.</p>
+  <p>There is no cloud backend, no user accounts, and no server-side storage. Optional online features contact public government services directly from your device; we do not operate or proxy these services. If you uninstall the app or clear its data, your locally stored records are permanently deleted.</p>
 
   <h2>Children's Privacy</h2>
   <p>Root &amp; Shelter does not knowingly collect any personal information from children. The app does not require an account and stores no data on our servers.</p>
@@ -103,8 +113,10 @@ footer a { color: var(--copper); }
     <li><strong>Google Play Billing:</strong> Payment processing for the one-time unlock. Subject to Google's privacy policy.</li>
     <li><strong>OpenFreeMap:</strong> Map tile serving. Subject to their terms of service.</li>
     <li><strong>OpenStreetMap:</strong> Geographic data under ODbL license.</li>
+    <li><strong>National Weather Service (api.weather.gov):</strong> Weather alerts and forecasts when Updates is enabled. Subject to <a href="https://www.weather.gov/privacy">NWS privacy policy</a>.</li>
+    <li><strong>U.S. Geological Survey (earthquake.usgs.gov):</strong> Earthquake data when Updates is enabled. Subject to <a href="https://www.usgs.gov/privacy-policy">USGS privacy policy</a>.</li>
   </ul>
-  <p>No other third-party services receive data from the app.</p>
+  <p>These services receive standard network information (such as your IP address) when contacted. No other third-party services receive data from the app.</p>
 
   <h2>Data Deletion</h2>
   <p>You can delete all your data at any time through Settings &gt; Clear All Data within the app, or by uninstalling the app. Since no data is stored on our servers, there is nothing for us to delete.</p>
