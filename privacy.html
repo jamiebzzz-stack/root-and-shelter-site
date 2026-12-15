@@ -48,12 +48,12 @@ footer a { color: var(--copper); }
 </header>
 
 <main>
-  <p><strong>Effective date:</strong> December 14, 2026</p>
+  <p><strong>Effective date:</strong> December 15, 2026</p>
   <p><strong>Developer:</strong> Ocoee Studios LLC</p>
   <p><strong>Contact:</strong> <a href="mailto:ocoeestudiosllc@gmail.com">ocoeestudiosllc@gmail.com</a></p>
 
   <h2>Summary</h2>
-  <p>Root &amp; Shelter stores your records locally on your device. No account is required. The app contacts external services only when you use an online feature described below (Updates, radio streaming, map tiles, purchases). Watch-area coordinates are sent to government weather services when Updates is enabled; other records are not included in those requests.</p>
+  <p>Root &amp; Shelter stores your records locally on your device. No account is required. The app contacts external services only when you use an online feature described below (Updates, radio streaming, map tiles, text-to-speech, purchases). Watch-area coordinates are sent to government weather services when Updates is enabled. Forecast text is passed to your device's text-to-speech engine, which may use network services depending on your device settings.</p>
 
   <h2>Data Stored on Your Device</h2>
   <p>The following data is created and stored locally when you use the app:</p>
@@ -76,7 +76,7 @@ footer a { color: var(--copper); }
     <li>Watch-area coordinates and saved briefings (Updates)</li>
     <li>App settings and preferences</li>
   </ul>
-  <p>This data is stored locally by the app. It is not sent to our servers or included in online requests. However, your device's operating system may include app data in device backups (such as Google backups), and you may share or export records using the app's share or export features. Consult your device's backup settings to control what is included.</p>
+  <p>This data is stored locally by the app and is not sent to our servers. Specific exceptions are described in the sections below: watch-area coordinates are sent to weather services when Updates is enabled, forecast text is passed to your device's TTS engine when you use speech playback, and map tile requests reveal the geographic area you are viewing. Your device's operating system may also include app data in device backups (such as Google backups), and you may share or export records using the app's share or export features. Consult your device's backup settings to control what is included.</p>
 
   <h2>Location Data</h2>
   <p>Root &amp; Shelter may request access to your device's GPS to:</p>
@@ -86,7 +86,7 @@ footer a { color: var(--copper); }
     <li>Show your position on the offline map</li>
   </ul>
   <p>The breadcrumb trail feature uses continuous foreground GPS tracking while recording is active. Trail coordinates are stored locally. Recording requires the app to be open and in the foreground; it does not track your location in the background or when the app is closed.</p>
-  <p>Location data is processed on your device. It is not transmitted to any server unless you enable Updates (see below). You can deny location permission and enter coordinates manually instead.</p>
+  <p>Location data is processed on your device. Watch-area coordinates are transmitted to weather services when Updates is enabled (see below). When you load online map tiles, the tile requests reveal the geographic area you are viewing to the tile server. You can deny location permission and enter coordinates manually instead.</p>
 
   <h2>Map Data</h2>
   <p>The offline map feature downloads map tiles from OpenFreeMap (openfreemap.org) for display. These tile requests are made directly from your device to the tile server. We do not operate the tile server and do not receive your map requests. Downloaded tiles are cached on your device for offline use. Map data is sourced from OpenStreetMap contributors under the Open Data Commons Open Database License (ODbL).</p>
@@ -102,10 +102,10 @@ footer a { color: var(--copper); }
   </ul>
   <p>These services receive network information such as your IP address. No household records, medical information, or personal data is included in these requests. Briefing results are saved locally for offline reading. No background requests are made; updates refresh only while the Updates screen is open and you have opted in.</p>
   <p>Requests to the NWS API include a User-Agent header identifying the app and developer contact email (ocoeestudiosllc@gmail.com), as required by NWS API terms. Your personal information is not included in this header.</p>
-  <p>You can disable Updates at any time. Disabling it stops all external requests and preserves your saved briefings for offline access.</p>
+  <p>You can disable Updates at any time. Disabling it stops Updates requests and preserves your saved briefings for offline access. Map tiles, radio streaming and billing operate independently of the Updates setting.</p>
 
   <h2>Radio Streaming</h2>
-  <p>The Emergency Radio feature lets you save radio stations and optionally enter internet stream URLs. When you play a stream, your device connects directly to the URL you entered. We do not operate or proxy these streams. The stream provider receives connection information including your IP address and the requested URL; redirects may contact additional providers. No household records or personal data is included in stream requests. Only HTTPS stream URLs are accepted.</p>
+  <p>The Emergency Radio feature lets you save radio stations and optionally enter internet stream URLs. When you play a stream, your device connects directly to the URL you entered. We do not operate or proxy these streams. The stream provider receives connection information including your IP address and the requested URL; redirects may contact additional providers. The app does not append household records to stream requests; however, URLs you enter may themselves contain identifying information. Only HTTPS stream URLs are accepted.</p>
 
   <h2>Saved Forecast Speech</h2>
   <p>The "Read saved forecast aloud" feature passes downloaded NWS forecast text to your device's selected text-to-speech engine (such as Google Text-to-Speech on Android). Offline speech was tested with a locally installed voice; other engines or voice settings may use network services for synthesis. We do not send forecast text to any service ourselves, but cannot control whether your selected TTS engine does. Consult your device's TTS settings and provider documentation for details.</p>
