@@ -48,9 +48,12 @@ footer a { color: var(--copper); }
 </header>
 
 <main>
-  <p><strong>Effective date:</strong> December 15, 2026</p>
+  <p><strong>Effective date:</strong> December 21, 2026</p>
   <p><strong>Developer:</strong> Ocoee Studios LLC</p>
   <p><strong>Contact:</strong> <a href="mailto:ocoeestudiosllc@gmail.com">ocoeestudiosllc@gmail.com</a></p>
+
+  <h2>Scope and Platform Availability</h2>
+  <p>This policy covers Root &amp; Shelter by Ocoee Studios LLC. The Android edition uses Google Play services for purchases. An iOS edition for iPhone and iPad is in development and is not yet available on the App Store. References to Apple services below describe the planned iOS edition, subject to verification and any necessary policy updates before release. Features and permissions may vary by platform.</p>
 
   <h2>Summary</h2>
   <p>Root &amp; Shelter stores your records locally on your device. No account is required. The app contacts external services only when you use an online feature described below (area setup, Updates, radio streaming, map tiles, text-to-speech, purchases). When you set up your area, the city or ZIP code you enter is sent to geocoding, facility, elevation and growing zone services to download local information. Time zones are resolved offline from bundled data. You can review and edit all results before saving. Watch-area coordinates are sent to government weather services when Updates is enabled. Forecast text is passed to your device's text-to-speech engine, which may use network services depending on your device settings.</p>
@@ -76,7 +79,7 @@ footer a { color: var(--copper); }
     <li>Watch-area coordinates and saved briefings (Updates)</li>
     <li>App settings and preferences</li>
   </ul>
-  <p>This data is stored locally by the app and is not sent to our servers. Specific exceptions are described in the sections below: watch-area coordinates are sent to weather services when Updates is enabled, forecast text is passed to your device's TTS engine when you use speech playback, and map tile requests reveal the geographic area you are viewing. Your device's operating system may also include app data in device backups (such as Google backups), and you may share or export records using the app's share or export features. Consult your device's backup settings to control what is included.</p>
+  <p>This data is stored locally by the app and is not sent to our servers. Specific exceptions are described in the sections below: watch-area coordinates are sent to weather services when Updates is enabled, forecast text is passed to your device's TTS engine when you use speech playback, and map tile requests reveal the geographic area you are viewing. Your device's operating system may also include app data in device backups (for example, Google device backups on Android or, for the planned iOS edition, Apple device backups such as iCloud), and you may share or export records using the app's share or export features. Consult your device's backup settings to control what is included.</p>
 
   <h2>Location Data</h2>
   <p>Root &amp; Shelter may request access to your device's GPS to:</p>
@@ -115,10 +118,11 @@ footer a { color: var(--copper); }
   <p>The Emergency Radio feature lets you save radio stations and optionally enter internet stream URLs. When you play a stream, your device connects directly to the URL you entered. We do not operate or proxy these streams. The stream provider receives connection information including your IP address and the requested URL; redirects may contact additional providers. The app does not append household records to stream requests; however, URLs you enter may themselves contain identifying information. Only HTTPS stream URLs are accepted.</p>
 
   <h2>Saved Forecast Speech</h2>
-  <p>The "Read saved forecast aloud" feature passes downloaded NWS forecast text to your device's selected text-to-speech engine (such as Google Text-to-Speech on Android). Offline speech was tested with a locally installed voice; other engines or voice settings may use network services for synthesis. We do not send forecast text to any service ourselves, but cannot control whether your selected TTS engine does. Consult your device's TTS settings and provider documentation for details.</p>
+  <p>The "Read saved forecast aloud" feature passes downloaded NWS forecast text to your device's selected text-to-speech engine (such as Google Text-to-Speech on Android or system speech synthesis on the planned iOS edition). Offline speech was tested on Android with a locally installed voice; other engines or voice settings may use network services for synthesis. We do not send forecast text to any service ourselves, but cannot control whether your selected TTS engine does. Consult your device's TTS settings and provider documentation for details.</p>
 
-  <h2>Google Play Billing</h2>
-  <p>If you purchase the full unlock ($0.99, one-time), the transaction is processed by Google Play. Google handles payment processing according to their own privacy policy. We receive a purchase confirmation (product ID, transaction ID, and purchase date) which is stored locally on your device to verify your unlock status. We do not receive or store your payment details, credit card number, or Google account information.</p>
+  <h2>Purchases and Billing</h2>
+  <p><strong>Android — Google Play Billing:</strong> If you purchase the full unlock ($0.99 USD, one-time), the transaction is processed by Google Play. Google handles payment processing according to its own privacy policy. We receive a purchase confirmation (product ID, transaction ID, and purchase date) which is stored locally on your device to verify your unlock status. We do not receive or store your payment details, credit card number, or Google account information.</p>
+  <p><strong>Planned iOS edition — Apple App Store:</strong> The intended one-time unlock will use Apple's in-app purchase system. Apple will process payments under its own privacy policy. The app is intended to use purchase and entitlement information supplied by Apple to unlock features and restore purchases, without receiving payment card details or Apple Account credentials. Final transaction handling will be confirmed before iOS release. Prices may vary by store and region.</p>
 
   <h2>No Analytics or Tracking</h2>
   <p>Root &amp; Shelter does not include any analytics SDKs, crash reporters, advertising frameworks, or tracking tools. We do not collect usage data, device identifiers, or behavioral information.</p>
@@ -131,7 +135,8 @@ footer a { color: var(--copper); }
 
   <h2>Third-Party Services</h2>
   <ul>
-    <li><strong>Google Play Billing:</strong> Payment processing for the one-time unlock. Subject to Google's privacy policy.</li>
+    <li><strong>Google Play Billing (Android):</strong> Payment processing for the one-time unlock. Subject to Google's privacy policy.</li>
+    <li><strong>Apple App Store / in-app purchases (planned iOS edition):</strong> Intended payment processing and purchase restoration. Subject to Apple's privacy policy; not yet available in Root &amp; Shelter.</li>
     <li><strong>OpenFreeMap:</strong> Map tile serving when you enable street map display. Subject to their terms of service.</li>
     <li><strong>OpenStreetMap / Nominatim (nominatim.openstreetmap.org):</strong> Geocoding when you set up your area. Subject to <a href="https://osmfoundation.org/wiki/Privacy_Policy">OSM Foundation privacy policy</a> and <a href="https://operations.osmfoundation.org/policies/nominatim/">Nominatim usage policy</a>.</li>
     <li><strong>Overpass API (maps.vk.com/osm/tools/overpass as primary; overpass-api.de as fallback):</strong> Facility data download when you set up your area. Your selected area's coordinates and the facility search query are sent to the server. The primary server is operated by VK; subject to VK's <a href="https://help.mail.ru/legal/terms/maps/privacy/">privacy policy</a>. The fallback servers are operated by volunteers; subject to their <a href="https://wiki.openstreetmap.org/wiki/Overpass_API#Policy">usage policy</a>.</li>
@@ -141,12 +146,12 @@ footer a { color: var(--copper); }
     <li><strong>National Weather Service (api.weather.gov):</strong> Weather alerts and forecasts when Updates is enabled. Subject to <a href="https://www.weather.gov/privacy">NWS privacy policy</a>.</li>
     <li><strong>U.S. Geological Survey (earthquake.usgs.gov):</strong> Earthquake data when Updates is enabled. Subject to <a href="https://www.usgs.gov/privacy-policy">USGS privacy policy</a>.</li>
     <li><strong>User-entered stream providers:</strong> Audio streaming when you play a station URL. We do not control which provider you enter; only HTTPS URLs are accepted.</li>
-    <li><strong>Device text-to-speech engine:</strong> Speech synthesis for reading saved forecasts aloud. The TTS engine is provided by your device manufacturer or OS (e.g., Google Text-to-Speech on Android). Some engines or voice configurations may use network services; their data practices are governed by their provider.</li>
+    <li><strong>Device text-to-speech engine:</strong> Speech synthesis for reading saved forecasts aloud. The TTS engine is provided by your device manufacturer or OS (e.g., Google Text-to-Speech on Android or system speech synthesis on the planned iOS edition). Some engines or voice configurations may use network services; their data practices are governed by their provider.</li>
   </ul>
   <p>These services receive standard network information (such as your IP address) when contacted. No other third-party services receive data from the app.</p>
 
   <h2>Data Deletion</h2>
-  <p>You can delete all your data at any time through Settings &gt; Clear All Data within the app, or by uninstalling the app. Since no data is stored on our servers, there is nothing for us to delete.</p>
+  <p>You can delete your locally stored app records through Settings &gt; Clear All Data within the app, or by deleting the app and its data from your device. Existing operating system backups and purchase records held by the applicable store are managed separately through their settings. Since no app records are stored on our servers, there is nothing for us to delete.</p>
 
   <h2>Changes to This Policy</h2>
   <p>If we update this privacy policy, the revised version will be posted at this URL with a new effective date. Material changes will be noted in the app's update description.</p>
